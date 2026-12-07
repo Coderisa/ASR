@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+!.env.example
+auth.db
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Hugging Face cache (optional, but keeps the repo small)
+.cache/
